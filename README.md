@@ -24,7 +24,7 @@ Este es un prototipo de un sistema **RAG (Retrieval-Augmented Generation)** cons
 1. Clonar el respositorio
 
 ```bash
-git clone https://github.com/tatymediina/tp-rag-langchain.git
+git clone https://github.com/britezmilu0/tp_rag_lanchain
 ```
 
 2. Moverse a la carpeta y abrir en Visual Studio Code
